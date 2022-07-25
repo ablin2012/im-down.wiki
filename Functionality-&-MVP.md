@@ -28,3 +28,14 @@
 * Users can search for challenges by name, category, and participants
 
 ### 7. Production README
+
+## Bonus MVPs
+### 8. Friends
+* Users can add other users as friends
+
+### 9. Direct Messages
+* Users can share challenge posts with friends
+* Users can send live messages to friends
+
+### 10. Category Favorites
+* Users can favorite categories to optimize their discover page
