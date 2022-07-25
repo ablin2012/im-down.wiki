@@ -5,5 +5,5 @@ Welcome to the ImDown wiki!
 
 * [Background and Overview](https://github.com/ablin2012/im-down/wiki/Background-and-Overview)
 * [Functionality & MVP](https://github.com/ablin2012/im-down/wiki/Functionality-&-MVP)
-* Technologies and Technical Challenges
+* [Group Members & Work Breakdown](https://github.com/ablin2012/im-down/wiki/Group-Members-&-Work-Breakdown)
 * Group Members and Work Breakdown
