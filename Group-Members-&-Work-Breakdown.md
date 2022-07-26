@@ -9,6 +9,12 @@
 * Create design docs and project wireframes - **Adam**
 
 ### June 25
+* Setup backend CRUD for challenges - **Lucy**
+* Setup frontend CRUD for challenges - **Quang**
+* Styling for challenge index and login/signup pages - **Quang**
+* Setup backend CRUD for posts - **Adam**
+* Setup backend photo uploading with AWS for users, challenges, and posts - **Adam**
+* Setup backend for likes and comments on posts - **Lucy**
 
 ### June 26
 
